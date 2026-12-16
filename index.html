@@ -26,6 +26,7 @@ html{scroll-behavior:smooth}section,[id]{scroll-margin-top:84px}
 @supports (animation-timeline: view()){@keyframes pxs{from{transform:translateY(-10%) scale(1.25);filter:blur(14px)}50%{filter:blur(0)}to{transform:translateY(10%) scale(1.06);filter:blur(14px)}}.pxs{animation:pxs linear both;animation-timeline:view()}}
 a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .prog{transform:scaleX(0)}
+@media (max-width: 600px){.seg{display:flex!important;width:100%;box-sizing:border-box;border-radius:24px!important}.seg button{flex:1 1 100%;text-align:center;justify-content:center}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.strike{background-size:100% 3px}}
 </style>
 </head>
@@ -186,7 +187,7 @@ a.btn:hover,.lift:hover{transform:translateY(-3px)}.lift{transition:transform .3
 <h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(34px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.03em">Uma pergunta antes de tudo: quer poder editar o site sozinho?</h2>
 <p style="margin: 18px 0 0; font-size: 19px; color: #3A3B3F">Cada projeto tem orçamento à medida, fechado depois de uma conversa de 30 minutos.</p>
 </div>
-<div role="group" aria-label="Escolher pacote" style="margin: 32px 0 0; display: inline-flex; flex-wrap: wrap; gap: 6px; padding: 6px; border: 1.5px solid #161616; border-radius: 999px; background: #FFFFFF">
+<div role="group" aria-label="Escolher pacote" class="seg" style="margin: 32px 0 0; display: inline-flex; flex-wrap: wrap; gap: 6px; padding: 6px; border: 1.5px solid #161616; border-radius: 999px; background: #FFFFFF">
 <button type="button" data-plan-pick="managed" aria-pressed="true">Não, prefiro pedir</button>
 <button type="button" data-plan-pick="edit" aria-pressed="false">Sim, quero editar eu</button>
 </div>
